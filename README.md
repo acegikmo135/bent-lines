@@ -3,7 +3,7 @@
 A small, hands-on web page that shows what a neural network really is: **a straight line plus a few bends added together**.
 You try to copy a wave with a straight line, then add bends, and watch the computer learn by nudging them. Works on phones.
 
-Live version: https://bent-lines.vercel.app/
+Live version: https://acegikmo135.github.io/bent-lines
 
 ## What you do in it (7 steps)
 
